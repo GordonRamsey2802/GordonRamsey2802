@@ -1,5 +1,7 @@
 👋 Hi, I’m @GordonRamsey2802
+
 👀 I’m interested in Server/Networking/Hardware/Minecraft-Server
+
 🌱 I’m currently learning Java
 
 <!---
